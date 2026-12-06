@@ -354,7 +354,7 @@ exports.PanelApp = defineComponent({
     CustomDropdownItem: components_1.CustomDropdownItem,
   },
   setup(e, t) {
-    var draggingOver = getCurrentInstance();
+    var a = getCurrentInstance();
     var i = ref();
     var { extensionPaths, sdk } = useInjectSdk();
     var r = useInjectStore();
